@@ -1,0 +1,35 @@
+# Codex/app runtime state
+.agents/
+.codex/
+
+# Workspace scratch and generated outputs
+work/*
+!work/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs and environment files
+*.log
+.env
+.env.*
+
+# Dependencies and build caches
+node_modules/
+dist/
+build/
+.next/
+.vite/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
